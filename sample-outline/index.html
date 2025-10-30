@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="전국 가챠샵과 피규어샵 위치를 한눈에! 내 주변 가챠샵을 빠르게 찾아보세요."
+    />
+    <meta
+      name="keywords"
+      content="가챠샵, 피규어샵, 캡슐토이, 가샤퐁, 애니메이션 굿즈"
+    />
+    <title>가챠샵 지도 - 전국 가챠샵 & 피규어샵 찾기</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- 헤더 -->
+    <header class="header header-transparent">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <h1>🎰 가챠샵 지도</h1>
+          </div>
+          <nav class="nav">
+            <a href="index.html" class="nav-link active">홈</a>
+            <a href="map.html" class="nav-link">지도</a>
+            <a href="list.html" class="nav-link">목록</a>
+            <a href="about.html" class="nav-link">소개</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero-section">
+      <div class="hero-background">
+        <div class="hero-pattern"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            전국 가챠샵 & 피규어샵을<br />
+            <span class="hero-highlight">한눈에</span>
+          </h1>
+          <p class="hero-subtitle">
+            가장 가까운 가챠샵을 찾아보세요.<br />
+            247개 매장 정보를 실시간으로 제공합니다.
+          </p>
+
+          <!-- 메인 검색 바 -->
+          <div class="hero-search">
+            <input
+              type="text"
+              class="hero-search-input"
+              placeholder="지역 또는 매장명을 검색하세요... (예: 홍대, 강남)"
+            />
+            <button class="hero-search-btn">🔍 검색</button>
+          </div>
+
+          <!-- CTA 버튼 -->
+          <div class="hero-cta">
+            <a href="map.html" class="cta-btn cta-btn-primary">
+              🗺️ 지도에서 찾기
+            </a>
+            <a href="list.html" class="cta-btn cta-btn-secondary">
+              📋 전체 목록 보기
+            </a>
+          </div>
+
+          <!-- 위치 기반 버튼 -->
+          <button class="location-quick-btn">
+            📍 내 위치에서 가장 가까운 매장 찾기
+          </button>
+        </div>
+      </div>
+
+      <!-- 스크롤 다운 표시 -->
+      <div class="scroll-indicator">
+        <span>아래로 스크롤</span>
+        <div class="scroll-arrow">↓</div>
+      </div>
+    </section>
+
+    <!-- 통계 섹션 -->
+    <section class="stats-banner">
+      <div class="container">
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-icon">🏪</div>
+            <div class="stat-number">247</div>
+            <div class="stat-label">등록 매장</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-icon">📍</div>
+            <div class="stat-number">17</div>
+            <div class="stat-label">광역시/도</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-icon">👥</div>
+            <div class="stat-number">1,234</div>
+            <div class="stat-label">월 방문자</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-icon">⭐</div>
+            <div class="stat-number">4.8</div>
+            <div class="stat-label">평균 평점</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 인기 지역 섹션 -->
+    <section class="section popular-regions">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">인기 지역</h2>
+          <p class="section-subtitle">
+            가장 많은 매장이 있는 지역을 확인해보세요
+          </p>
+        </div>
+
+        <div class="region-grid">
+          <a href="list.html?region=seoul" class="region-card">
+            <div class="region-card-icon">🏙️</div>
+            <h3 class="region-card-title">서울</h3>
+            <p class="region-card-count">123개 매장</p>
+            <span class="region-card-badge">인기</span>
+          </a>
+
+          <a href="list.html?region=busan" class="region-card">
+            <div class="region-card-icon">🌊</div>
+            <h3 class="region-card-title">부산</h3>
+            <p class="region-card-count">45개 매장</p>
+          </a>
+
+          <a href="list.html?region=gyeonggi" class="region-card">
+            <div class="region-card-icon">🏘️</div>
+            <h3 class="region-card-title">경기</h3>
+            <p class="region-card-count">67개 매장</p>
+          </a>
+
+          <a href="list.html?region=incheon" class="region-card">
+            <div class="region-card-icon">✈️</div>
+            <h3 class="region-card-title">인천</h3>
+            <p class="region-card-count">18개 매장</p>
+          </a>
+
+          <a href="list.html?region=daegu" class="region-card">
+            <div class="region-card-icon">🍎</div>
+            <h3 class="region-card-title">대구</h3>
+            <p class="region-card-count">23개 매장</p>
+          </a>
+
+          <a href="list.html?region=daejeon" class="region-card">
+            <div class="region-card-icon">🔬</div>
+            <h3 class="region-card-title">대전</h3>
+            <p class="region-card-count">15개 매장</p>
+          </a>
+        </div>
+
+        <div class="section-cta">
+          <a href="list.html" class="btn-outline-large">모든 지역 보기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 최근 추가 매장 섹션 -->
+    <section class="section recent-shops">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">최근 추가된 매장</h2>
+          <p class="section-subtitle">새롭게 등록된 가챠샵을 확인하세요</p>
+        </div>
+
+        <div class="shop-carousel">
+          <!-- 매장 카드 1 -->
+          <div class="shop-card-landing">
+            <div class="shop-card-badge">NEW</div>
+            <div class="shop-card-header">
+              <span class="shop-type-badge gacha">가챠샵</span>
+            </div>
+            <div class="shop-card-body">
+              <h3 class="shop-name">홍대 가챠샵</h3>
+              <p class="shop-location">📍 서울 마포구</p>
+              <p class="shop-info">🎰 머신 15대 · 🅿️ 주차가능</p>
+              <div class="shop-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span class="rating-text">4.5</span>
+              </div>
+            </div>
+            <a href="detail.html" class="shop-card-link">상세보기 →</a>
+          </div>
+
+          <!-- 매장 카드 2 -->
+          <div class="shop-card-landing">
+            <div class="shop-card-badge">NEW</div>
+            <div class="shop-card-header">
+              <span class="shop-type-badge figure">피규어샵</span>
+            </div>
+            <div class="shop-card-body">
+              <h3 class="shop-name">강남 피규어샵</h3>
+              <p class="shop-location">📍 서울 강남구</p>
+              <p class="shop-info">🏪 넓은 매장 · 🌟 고급 피규어</p>
+              <div class="shop-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span class="rating-text">4.8</span>
+              </div>
+            </div>
+            <a href="detail.html" class="shop-card-link">상세보기 →</a>
+          </div>
+
+          <!-- 매장 카드 3 -->
+          <div class="shop-card-landing">
+            <div class="shop-card-badge">NEW</div>
+            <div class="shop-card-header">
+              <span class="shop-type-badge both">둘 다</span>
+            </div>
+            <div class="shop-card-body">
+              <h3 class="shop-name">신촌 토이샵</h3>
+              <p class="shop-location">📍 서울 서대문구</p>
+              <p class="shop-info">🎰 머신 20대 · 📦 신작 많음</p>
+              <div class="shop-rating">
+                <span class="stars">⭐⭐⭐⭐</span>
+                <span class="rating-text">4.3</span>
+              </div>
+            </div>
+            <a href="detail.html" class="shop-card-link">상세보기 →</a>
+          </div>
+
+          <!-- 매장 카드 4 -->
+          <div class="shop-card-landing">
+            <div class="shop-card-badge">NEW</div>
+            <div class="shop-card-header">
+              <span class="shop-type-badge gacha">가챠샵</span>
+            </div>
+            <div class="shop-card-body">
+              <h3 class="shop-name">건대 가챠펍</h3>
+              <p class="shop-location">📍 서울 광진구</p>
+              <p class="shop-info">☕ 카페 병행 · 🎰 머신 25대</p>
+              <div class="shop-rating">
+                <span class="stars">⭐⭐⭐⭐⭐</span>
+                <span class="rating-text">4.7</span>
+              </div>
+            </div>
+            <a href="detail.html" class="shop-card-link">상세보기 →</a>
+          </div>
+        </div>
+
+        <div class="section-cta">
+          <a href="list.html" class="btn-primary-large">전체 매장 보기 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주요 기능 섹션 -->
+    <section class="section features-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">가챠샵 지도의 특별한 기능</h2>
+          <p class="section-subtitle">더 쉽고 빠르게 가챠샵을 찾는 방법</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-box">
+            <div class="feature-box-icon">🗺️</div>
+            <h3 class="feature-box-title">지도로 한눈에</h3>
+            <p class="feature-box-text">
+              전국의 가챠샵과 피규어샵 위치를 지도에서 바로 확인하세요. 마커를
+              클릭하면 매장 정보를 즉시 볼 수 있습니다.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-box-icon">📍</div>
+            <h3 class="feature-box-title">위치 기반 검색</h3>
+            <p class="feature-box-text">
+              현재 위치에서 가장 가까운 매장을 자동으로 찾아드립니다. 거리순
+              정렬로 편리하게 방문하세요.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-box-icon">ℹ️</div>
+            <h3 class="feature-box-title">상세한 정보</h3>
+            <p class="feature-box-text">
+              영업시간, 연락처, 주차 가능 여부, 머신 수 등 방문에 필요한 모든
+              정보를 제공합니다.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-box-icon">🔍</div>
+            <h3 class="feature-box-title">강력한 필터</h3>
+            <p class="feature-box-text">
+              매장 타입, 지역, 거리 등 다양한 조건으로 필터링하여 원하는 매장을
+              빠르게 찾을 수 있습니다.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-box-icon">📱</div>
+            <h3 class="feature-box-title">모바일 최적화</h3>
+            <p class="feature-box-text">
+              언제 어디서나 스마트폰으로 가챠샵을 검색하고 바로 길찾기를 시작할
+              수 있습니다.
+            </p>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-box-icon">🆕</div>
+            <h3 class="feature-box-title">실시간 업데이트</h3>
+            <p class="feature-box-text">
+              새로 오픈하는 매장과 최신 정보를 지속적으로 업데이트하여 항상
+              정확한 정보를 제공합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 사용 방법 섹션 -->
+    <section class="section how-to-section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">이용 방법</h2>
+          <p class="section-subtitle">3단계로 간편하게 가챠샵 찾기</p>
+        </div>
+
+        <div class="steps-container">
+          <div class="step-item">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3 class="step-title">검색하기</h3>
+              <p class="step-text">
+                지역명이나 매장명을 검색하거나<br />
+                내 위치 버튼을 클릭하세요
+              </p>
+            </div>
+          </div>
+
+          <div class="step-arrow">→</div>
+
+          <div class="step-item">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3 class="step-title">매장 선택</h3>
+              <p class="step-text">
+                지도 또는 목록에서<br />
+                원하는 매장을 선택하세요
+              </p>
+            </div>
+          </div>
+
+          <div class="step-arrow">→</div>
+
+          <div class="step-item">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3 class="step-title">방문하기</h3>
+              <p class="step-text">
+                상세 정보를 확인하고<br />
+                길찾기로 바로 출발하세요
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 최종 CTA 섹션 -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="final-cta-content">
+          <h2 class="final-cta-title">
+            지금 바로 가까운<br />
+            가챠샵을 찾아보세요!
+          </h2>
+          <p class="final-cta-text">
+            247개 매장 정보가 여러분을 기다리고 있습니다
+          </p>
+          <div class="final-cta-buttons">
+            <a href="map.html" class="cta-btn cta-btn-primary cta-btn-large">
+              🗺️ 지도에서 찾기
+            </a>
+            <a href="list.html" class="cta-btn cta-btn-secondary cta-btn-large">
+              📋 목록 보기
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3 class="footer-title">가챠샵 지도</h3>
+            <p class="footer-text">
+              전국 가챠샵과 피규어샵 위치 정보를<br />
+              쉽고 빠르게 찾아보세요.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4 class="footer-heading">바로가기</h4>
+            <ul class="footer-links">
+              <li><a href="map.html">지도</a></li>
+              <li><a href="list.html">목록</a></li>
+              <li><a href="about.html">소개</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4 class="footer-heading">정보</h4>
+            <ul class="footer-links">
+              <li><a href="#">이용약관</a></li>
+              <li><a href="#">개인정보처리방침</a></li>
+              <li><a href="#">문의하기</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4 class="footer-heading">문의</h4>
+            <p class="footer-text">
+              📧 contact@gachashop-map.com<br />
+              📱 @gachashop_map
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 가챠샵 지도. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

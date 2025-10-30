@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>매장 목록 - 가챠샵 지도</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 헤더 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🎰 가챠샵 지도</h1>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">지도</a>
+                    <a href="list.html" class="nav-link active">목록</a>
+                    <a href="about.html" class="nav-link">소개</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="main list-page">
+        <div class="container">
+            <!-- 페이지 헤더 -->
+            <div class="page-header">
+                <h2>전국 가챠샵 & 피규어샵 목록</h2>
+                <p class="page-subtitle">총 <strong>247</strong>개 매장</p>
+            </div>
+
+            <!-- 검색 및 필터 바 -->
+            <div class="list-controls">
+                <div class="search-bar-large">
+                    <input type="text" class="search-input-large" placeholder="매장명, 주소, 지역으로 검색...">
+                    <button class="search-btn-large">🔍 검색</button>
+                </div>
+
+                <div class="filter-bar">
+                    <!-- 매장 타입 필터 -->
+                    <div class="filter-item">
+                        <label>타입</label>
+                        <select class="select-input-small">
+                            <option>전체</option>
+                            <option>가챠샵</option>
+                            <option>피규어샵</option>
+                            <option>둘 다</option>
+                        </select>
+                    </div>
+
+                    <!-- 지역 필터 -->
+                    <div class="filter-item">
+                        <label>지역</label>
+                        <select class="select-input-small">
+                            <option>전체</option>
+                            <option>서울특별시</option>
+                            <option>부산광역시</option>
+                            <option>경기도</option>
+                        </select>
+                    </div>
+
+                    <!-- 정렬 -->
+                    <div class="filter-item">
+                        <label>정렬</label>
+                        <select class="select-input-small">
+                            <option>추천순</option>
+                            <option>거리순</option>
+                            <option>이름순</option>
+                            <option>최신순</option>
+                        </select>
+                    </div>
+
+                    <!-- 뷰 타입 전환 -->
+                    <div class="view-toggle">
+                        <button class="view-toggle-btn active" data-view="grid">
+                            ▦ 카드
+                        </button>
+                        <button class="view-toggle-btn" data-view="list">
+                            ☰ 리스트
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 매장 카드 그리드 -->
+            <div class="shop-grid">
+                <!-- 매장 카드 1 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge gacha">가챠샵</span>
+                        <span class="distance-badge">0.5km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">홍대 가챠샵</h3>
+                        <p class="shop-address">📍 서울 마포구 양화로 160</p>
+                        <p class="shop-phone">📞 02-1234-5678</p>
+                        <p class="shop-hours">🕐 11:00 - 21:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">주차가능</span>
+                            <span class="tag">머신 15대</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+
+                <!-- 매장 카드 2 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge figure">피규어샵</span>
+                        <span class="distance-badge">1.2km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">강남 피규어샵</h3>
+                        <p class="shop-address">📍 서울 강남구 테헤란로 123</p>
+                        <p class="shop-phone">📞 02-2345-6789</p>
+                        <p class="shop-hours">🕐 12:00 - 22:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">넓은 매장</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+
+                <!-- 매장 카드 3 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge both">둘 다</span>
+                        <span class="distance-badge">1.8km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">신촌 토이샵</h3>
+                        <p class="shop-address">📍 서울 서대문구 신촌로 50</p>
+                        <p class="shop-phone">📞 02-3456-7890</p>
+                        <p class="shop-hours">🕐 10:00 - 20:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">머신 20대</span>
+                            <span class="tag">신작 많음</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+
+                <!-- 매장 카드 4 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge gacha">가챠샵</span>
+                        <span class="distance-badge">2.3km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">이태원 캡슐토이</h3>
+                        <p class="shop-address">📍 서울 용산구 이태원로 200</p>
+                        <p class="shop-phone">📞 정보 없음</p>
+                        <p class="shop-hours">🕐 12:00 - 21:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">머신 10대</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+
+                <!-- 매장 카드 5 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge figure">피규어샵</span>
+                        <span class="distance-badge">3.5km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">명동 아트토이</h3>
+                        <p class="shop-address">📍 서울 중구 명동길 74</p>
+                        <p class="shop-phone">📞 02-4567-8901</p>
+                        <p class="shop-hours">🕐 11:00 - 21:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">고급 피규어</span>
+                            <span class="tag">한정판</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+
+                <!-- 매장 카드 6 -->
+                <div class="shop-card">
+                    <div class="shop-card-header">
+                        <span class="shop-type-badge both">둘 다</span>
+                        <span class="distance-badge">4.1km</span>
+                    </div>
+                    <div class="shop-card-body">
+                        <h3 class="shop-name">건대 가챠펍</h3>
+                        <p class="shop-address">📍 서울 광진구 능동로 120</p>
+                        <p class="shop-phone">📞 02-5678-9012</p>
+                        <p class="shop-hours">🕐 13:00 - 23:00</p>
+                        <div class="shop-tags">
+                            <span class="tag">머신 25대</span>
+                            <span class="tag">카페 병행</span>
+                        </div>
+                    </div>
+                    <div class="shop-card-footer">
+                        <button class="btn-outline">길찾기</button>
+                        <a href="detail.html" class="btn-primary">상세보기</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 페이지네이션 -->
+            <div class="pagination">
+                <button class="pagination-btn" disabled>‹ 이전</button>
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <button class="pagination-btn">4</button>
+                <button class="pagination-btn">5</button>
+                <span class="pagination-dots">...</span>
+                <button class="pagination-btn">42</button>
+                <button class="pagination-btn">다음 ›</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 가챠샵 지도. All rights reserved.</p>
+            <p class="footer-links">
+                <a href="about.html">소개</a> | 
+                <a href="#">이용약관</a> | 
+                <a href="#">개인정보처리방침</a> | 
+                <a href="#">문의하기</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
